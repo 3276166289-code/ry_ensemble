@@ -1,0 +1,11 @@
+# 数据与实验产物不入库
+datasets/
+models/
+output/
+*.csv.gz
+*.json.gz
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
